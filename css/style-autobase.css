@@ -104,3 +104,8 @@ header .logo-wrap .logo img{height:68px;width:auto;max-width:100%}
    left-hand shade to stay legible at every viewport. */
 .Home #hero-wrap:before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
   background:linear-gradient(90deg,rgba(0,0,0,.78) 0%,rgba(0,0,0,.55) 38%,rgba(0,0,0,.18) 68%,rgba(0,0,0,0) 100%)}
+
+/* Finance page apply box: the application CTA is white with black text so it reads as the
+   primary action on the dark panel; the phone CTA is solid red with white text. */
+.btn-apply-white{background-color:#fff;color:#111;border:1px solid #fff}
+.btn-apply-white:hover,.btn-apply-white:focus,.btn-apply-white:active{background-color:#ececec;color:#111;border-color:#ececec}
